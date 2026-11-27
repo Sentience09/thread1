@@ -4,7 +4,7 @@ Aplikasi **Habit Tracker** berbasis Java Swing GUI yang terintegrasi dengan data
 
 ## Identitas Mahasiswa
 * **NIM:** F1D02410146
-* **Nama:** [Isi Nama Lengkap Kamu]
+* **Nama:** Revano Januar Adiguna Prawira
 * **Kelas:** 5C
 
 ---
